@@ -84,6 +84,87 @@ GLX Task Pro verändert keine anderen Programme. Updates werden im Programm ange
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Stand: Version 0.6.1. Seit Version 0.5.8 ist GLX Task Pro ein **Dock wie RocketDock**: eine Leiste mit deinen Programmen, Ordnern und Schnellzugriffen am Bildschirmrand. Dazu kommt ein eigenes **Aufklappmenü neben dem Startknopf**.
+
+### 🚀 Was ins Dock passt
+
+| Eintrag | Was er macht |
+|---|---|
+| Programm | startet das Programm, läuft es schon, holt ein Klick sein Fenster nach vorn (Umschalt + Klick startet es neu) |
+| Ordner | öffnet den Ordner, Rechtsklick „Inhalt zeigen“ |
+| Windows-Orte | Dieser PC, jedes Laufwerk, Papierkorb und deine Benutzerordner per Häkchen, mit dem vollen Windows-Kontextmenü |
+| Schnellzugriff | Internetadresse (https://…), Windows-Befehl (z. B. ms-settings:) oder Pfad |
+| Aufklapp-Ordner | öffnet beim Klick ein kompaktes Raster mit Symbolen (bis 9 Spalten), Unterordner im selben Raster mit „Zurück“ |
+| Trenner | teilt das Dock in Gruppen |
+
+- **Laufende Programme zeigen** (auch minimierte): Sie erscheinen hinter einem Trenner am Ende des Docks, Rechtsklick „Im Dock behalten“ heftet sie fest an.
+- Ein **Punkt** unter einem Symbol zeigt ein laufendes Programm, ein kleines **Dreieck** einen Aufklapp-Ordner.
+- **Papierkorb im Dock:** Datei oder Ordner darauf ziehen, schon liegt sie im Papierkorb (wiederherstellbar).
+- **Ziehen und ablegen:** Dateien aus dem Explorer aufs Dock oder direkt in einen Aufklapp-Ordner ziehen, Symbole im Dock mit der Maus verschieben.
+- **Senden an:** Rechtsklick auf Datei, Programm oder Ordner, „Senden an“ > „GLX Task Pro“.
+- **Dock sperren** gegen versehentliches Verschieben, mit gedrückter Strg-Taste geht es trotzdem.
+
+### 📍 Wo das Dock sitzt und wie es sich verhält
+
+| Einstellung | Möglichkeiten |
+|---|---|
+| Wo | oben, unten, links, rechts, über der Taskleiste (kommt und geht mit ihr), auf dem Desktop (frei verschiebbar, hinter allen Fenstern) |
+| Ausrichtung | Anfang, Mitte, Ende, dazu Abstand zum Rand |
+| Bildschirm | bei mehreren Bildschirmen frei wählbar |
+| Anzeige | Ausblenden (gleitet heraus, Wartezeit einstellbar) oder Fest (mit „Platz am Rand freihalten“ wie die Taskleiste) |
+| Ebene | über allem oder im Hintergrund (kommt nach vorn, wenn du an den Rand fährst) |
+| Vollbild | bleibt bei Spielen und Filmen weg, außer „Auch über Vollbild-Programmen“ ist an |
+
+**Rechtsklick auf ein Symbol:** Öffnen, Als Administrator ausführen, Dateispeicherort öffnen, Inhalt zeigen, Fenster schließen, Umbenennen, Symbol ändern, Entfernen, Windows-Kontextmenü.
+**Rechtsklick auf die freie Fläche:** Hinzufügen, Position, Größe, Aussehen, Design, Ausblenden, Vordergrund, Sperren, Einstellungen, Beenden.
+
+### 🎨 Aussehen des Docks
+
+- **Symbolgröße** von 32 bis 96 Pixel.
+- **Vergrößern beim Überfahren** wie bei RocketDock: Stärke, mitwachsende Nachbarn und Tempo einstellbar.
+- **Leuchten beim Überfahren** (abschaltbar).
+- **Namen:** Schriftgröße, Schriftfarbe, Schatten, fett, mit oder ohne Feld.
+- **Hintergrund:** wie das Design, eigene Farbe oder durchsichtig, mit Deckkraft.
+- **Rahmen:** an oder aus, Farbe (Design oder eigene), Breite, Leuchten.
+- **GLX-Farbwähler:** Akzentfarben aller Designs (Türkis zuerst), Grundfarben, Mischfeld mit Farbton-Regler und eigener Farbcode.
+- Die **Vorschau** im Programmfenster zeigt jede Änderung sofort.
+
+### 📋 Aufklappmenü neben Start
+
+- **Zwei Spalten** mit eigenem Inhalt, unabhängig vom Dock. Fährst du über einen Ordner, klappt sein Inhalt daneben auf.
+- Je Spalte: **Liste oder Kacheln**, Symbolgröße und Schriftgröße. Eine leere Spalte fällt weg.
+- **5 Öffnungseffekte:** Aufrollen, Einpixeln, Kristallisieren, Gleiten, Zufall (oder kein Effekt), dazu Tempo.
+- **Form** breit oder hoch, Wartezeit beim Aufklappen, Namen unter den Kacheln an oder aus.
+- **Design** wie das Programm, wie Windows oder ein eigenes.
+- Öffnen per Klick auf das Symbol neben Start, mit **Windows-Taste + 1** (an erster Stelle) oder überall an der Maus mit **Strg + Alt + Leertaste** (abschaltbar).
+- Eine kurze **Anleitung in drei Schritten** hilft beim Anheften neben dem Startknopf.
+
+### 🖼️ Symbole
+
+- **2 eingebaute Sammlungen: Modern und Retro**, je 32 Symbole: Ordner in **8 Farben** (gelb, blau, grün, rot, lila, orange, grau, türkis), jeweils offen und geschlossen, dazu **16 Systemsymbole** (Computer, Papierkorb, Einstellungen, Dokument, Bild, Musik, Video, Download, Stern, Herz, Start, Suche, Cloud, Konsole, Internet, E-Mail).
+- **Eigene Sammlungen** aus Ordnern mit **ico, png, jpg, dll und icl**.
+- **Sicherheitskopie** jeder eigenen Sammlung unter Dokumente\GLX Task Pro\Bibliotheken, so geht kein Symbol verloren.
+
+### ⚙️ Programm und Einstellungen
+
+| Bereich | Was es gibt |
+|---|---|
+| Designs | 13: Wie Windows, GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Hoher Kontrast |
+| Sprachen | Deutsch und Englisch |
+| Textgröße | 85 % bis 175 % für Schrift und Knöpfe |
+| Oberfläche | 3D-Symbole im Seitenmenü und auf den Knöpfen, die sich beim Überfahren heben und leuchten |
+| Start | mit Windows starten, Programmfenster öffnet so, wie du es geschlossen hast |
+| Updates | Suche beim Start und alle paar Stunden, „Was ist neu“-Fenster, Setup wird nur nach geprüfter Prüfsumme gestartet |
+| Test | 7 Tage ohne Einschränkung, danach schaltet sich nur das Dock ab, Einträge und Einstellungen bleiben |
+
+Programme aus dem Dock starten immer mit deinen normalen Rechten. Deine Einstellungen liegen unter %APPDATA%\GLX Task Pro.
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Windows 10 oder Windows 11 (64-Bit)

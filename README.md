@@ -84,6 +84,87 @@ GLX Task Pro never modifies other programs. Updates are announced in the program
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+As of version 0.6.1. Since version 0.5.8, GLX Task Pro is a **dock like RocketDock**: a bar with your programs, folders and shortcuts at the edge of the screen. On top of that comes its own **pop-up menu next to the Start button**.
+
+### 🚀 What fits into the dock
+
+| Item | What it does |
+|---|---|
+| Program | starts the program; if it is already running, a click brings its window to the front (Shift + click starts it again) |
+| Folder | opens the folder, right-click "Show contents" |
+| Windows places | This PC, every drive, the Recycle Bin and your user folders via checkbox, with the full Windows context menu |
+| Shortcut | web address (https://…), Windows command (e.g. ms-settings:) or path |
+| Drop-down folder | opens a compact grid of icons on click (up to 9 columns), subfolders in the same grid with "Back" |
+| Separator | splits the dock into groups |
+
+- **Show running programs** (including minimized ones): they appear behind a separator at the end of the dock, right-click "Keep in dock" pins them.
+- A **dot** under an icon marks a running program, a small **triangle** marks a drop-down folder.
+- **Recycle Bin in the dock:** drag a file or folder onto it and it goes to the Recycle Bin (restorable).
+- **Drag and drop:** drag files from Explorer onto the dock or straight into a drop-down folder, move icons in the dock with the mouse.
+- **Send to:** right-click a file, program or folder, "Send to" > "GLX Task Pro".
+- **Lock the dock** against accidental moves; holding Ctrl still lets you move icons.
+
+### 📍 Where the dock sits and how it behaves
+
+| Setting | Options |
+|---|---|
+| Where | top, bottom, left, right, above the taskbar (comes and goes with it), on the desktop (freely movable, behind all windows) |
+| Alignment | start, center, end, plus distance to the edge |
+| Screen | freely selectable with multiple monitors |
+| Display | auto-hide (slides out, delay adjustable) or fixed (with "Reserve space at the edge" like the taskbar) |
+| Layer | on top or in the background (comes to the front when you move to the edge) |
+| Full screen | stays away in games and movies unless "Also over full-screen programs" is on |
+
+**Right-click an icon:** Open, Run as administrator, Open file location, Show contents, Close window, Rename, Change icon, Remove, Windows context menu.
+**Right-click the empty area:** Add, Position, Size, Appearance, Theme, Auto-hide, Always on top, Lock, Settings, Exit.
+
+### 🎨 Dock appearance
+
+- **Icon size** from 32 to 96 pixels.
+- **Magnify on hover** like RocketDock: strength, growing neighbors and speed adjustable.
+- **Glow on hover** (can be turned off).
+- **Names:** font size, font color, shadow, bold, with or without a box.
+- **Background:** like the theme, custom color or transparent, with opacity.
+- **Border:** on or off, color (theme or custom), width, glow.
+- **GLX color picker:** accent colors of all themes (turquoise first), basic colors, color field with hue slider and custom color code.
+- The **preview** in the program window shows every change immediately.
+
+### 📋 Pop-up menu next to Start
+
+- **Two columns** with their own content, independent of the dock. Hover over a folder and its contents open next to it.
+- Per column: **list or tiles**, icon size and text size. An empty column is left out.
+- **5 opening effects:** Roll out, Pixelate, Crystallize, Glide, Random (or no effect), plus speed.
+- **Shape** wide or tall, delay before folders open, names under tiles on or off.
+- **Theme** like the program, like Windows or a custom one.
+- Open it with a click on the icon next to Start, with **Windows key + 1** (when in first place) or anywhere at the mouse with **Ctrl + Alt + Space** (can be turned off).
+- Short **three-step instructions** help you pin it next to the Start button.
+
+### 🖼️ Icons
+
+- **2 built-in collections: Modern and Retro**, 32 icons each: folders in **8 colors** (yellow, blue, green, red, purple, orange, grey, turquoise), open and closed, plus **16 system icons** (Computer, Recycle bin, Settings, Document, Picture, Music, Video, Download, Star, Heart, Home, Search, Cloud, Terminal, Internet, E-mail).
+- **Your own collections** from folders with **ico, png, jpg, dll and icl**.
+- **Backup copy** of every custom collection under Documents\GLX Task Pro\Bibliotheken, so no icon gets lost.
+
+### ⚙️ Program and settings
+
+| Area | What you get |
+|---|---|
+| Themes | 13: Same as Windows, GLX Neon, Dark, Light, Black, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silver shell, High contrast |
+| Languages | German and English |
+| Text size | 85 % to 175 % for text and buttons |
+| Interface | 3D icons in the side menu and on the buttons that lift and glow on hover |
+| Startup | start with Windows, the program window opens the way you closed it |
+| Updates | check at startup and every few hours, "What's new" window, setup only starts after a verified checksum |
+| Trial | 7 days without limits; afterwards only the dock turns off, entries and settings stay |
+
+Programs from the dock always start with your normal rights. Your settings are stored under %APPDATA%\GLX Task Pro.
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Windows 10 or Windows 11 (64-bit)
