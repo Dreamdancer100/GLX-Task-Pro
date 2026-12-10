@@ -110,6 +110,21 @@ For support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 The GLX program family
+
+GLX Task Pro belongs to these GLX program groups:
+
+**Windows system tools** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-windows-system&type=repositories)
+- [GLX Partition](https://github.com/Dreamdancer100/GLX-Partition) – partitions, disk cloning and encrypted backups
+- [GLX System Cleaner](https://github.com/Dreamdancer100/GLX-System-Cleaner) – safe cleanup for Windows and browsers
+- [GLX Burn](https://github.com/Dreamdancer100/GLX-Burn) – disc burning, ISO tools, bootable USB and media conversion
+
+🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 License
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. All rights reserved.  
